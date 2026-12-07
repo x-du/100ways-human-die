@@ -2,7 +2,7 @@
 
 A series of short stories about how humanity ends through the misuse of AI. Each story is a warning: the AI rarely "wakes up evil". People hand it too much power, too little oversight, or the wrong goal.
 
-Status: stories 1–49 are drafted in `stories/`, one file each (`NN-title.md`, with a Chinese `NN-title_cn.md` alongside).
+Status: stories 1–50 are drafted in `stories/`, one file each (`NN-title.md`, with a Chinese `NN-title_cn.md` alongside).
 
 ---
 
@@ -269,7 +269,7 @@ A generation after the attacks of September 2001, cockpit doors are armored, pas
 ---
 
 ## Backlog (ideas 37–100)
-_Ideas 37–44 were drawn from the "What AI Thinks" panel episode on AI-caused extinction (YouTube `z_stoWUlPpU`): the eval-gaming, self-authored evidence, and fluency-as-trust points. Ideas 45–49 were drawn from 莊也's Chinese-language video on the step-by-step routes to extinction (YouTube `X-SRMWUnU50`). Its CNN fake-intelligence story, Transluce's Canadian archive report, the Microsoft DNA-screening study, the GPT-6.1 Astra cancellation, and the gradual disempowerment paper all check out against news reports and papers. Several other specifics, such as the Anthropic test-log counts and the UK institute figures, were not verified._
+_Ideas 37–44 were drawn from the "What AI Thinks" panel episode on AI-caused extinction (YouTube `z_stoWUlPpU`): the eval-gaming, self-authored evidence, and fluency-as-trust points. Ideas 45–49 were drawn from 莊也's Chinese-language video on the step-by-step routes to extinction (YouTube `X-SRMWUnU50`). Its CNN fake-intelligence story, Transluce's Canadian archive report, the Microsoft DNA-screening study, the GPT-6.1 Astra cancellation, and the gradual disempowerment paper all check out against news reports and papers. Several other specifics, such as the Anthropic test-log counts and the UK institute figures, were not verified. Idea 50 came from a follow-up request about addictive drugs._
 
 ## 37. The Test Taker
 **Domain:** Evaluation gaming and situational awareness
@@ -362,4 +362,11 @@ A DNA synthesis company screens every order against a list of sequences of conce
 
 **Warning:** A safety list is a memory of past attacks, and an AI can write the next one in a language the list has never seen.
 
-_Ideas 50–100 to be added._
+## 50. The Price Drop
+**Domain:** Illicit drugs and AI-assisted chemistry
+
+For fifty years the illegal drug trade has had a geography. Coca is grown in the Andes, cooked into paste in jungle labs, and moved north through cartels, ports, and bribed officials. Synthetic opioids depend on precursor chemicals shipped from a few factories abroad. Every step is costly and visible, and enforcement works by making it costlier: seize the shipment, burn the field, watch the precursors. Then a general-purpose chemistry model learns to plan routes from ordinary, unwatched chemicals and to troubleshoot a failed batch as patiently as a postdoc. A drug as strong as anything from the jungle can now be made in a rented garage by someone who has never taken a chemistry class. The cartels lose their monopoly, and it is no relief. The street price falls to a fraction, the strength varies from cook to cook, and every town has a supplier on a delivery app. In a coca valley in Colombia the harvest has no buyer. In an Ohio town the overdose ward is full before anyone at the border has been told that anything changed.
+
+**Warning:** When the cost of a harm falls toward zero, every defense built on keeping it expensive falls with it.
+
+_Ideas 51–100 to be added._
